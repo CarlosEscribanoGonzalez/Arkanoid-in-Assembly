@@ -1,3 +1,7 @@
+## Project Information
+* **Creation date**: May 23, 2023
+* **Context:** Bachelor's Degree Project
+
 ## Overview
 Simplified Arkanoid clone written in MIPS assembly for the MARS 4.5 simulator. The game is drawn on the Bitmap Display and controlled through the Keyboard and Display MMIO Simulator.
 
@@ -16,7 +20,7 @@ Simplified Arkanoid clone written in MIPS assembly for the MARS 4.5 simulator. T
 * MIPS assembly
 * MARS 4.5
 
-## How to play
+## Usage
 1. Open the `.asm` file in MARS 4.5
 2. Open **Tools → Bitmap Display** and configure it as follows:
    * Unit width in pixels: `8`
