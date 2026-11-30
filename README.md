@@ -6,7 +6,7 @@
 Simplified Arkanoid clone written in MIPS assembly for the MARS 4.5 simulator. The game is drawn on the Bitmap Display and controlled through the Keyboard and Display MMIO Simulator.
 
 ## Features
-* Paddle controlled with **a** / **d**, with limits at both screen margins
+* Paddle controlled with **A** / **D**, with limits at both screen margins
 * 90 blocks arranged in 3 rows of 30, each row with its own color
 * Ball with diagonal movement that bounces off the walls, the paddle and the blocks, handling side, vertical and corner hits
 * Lives system (5 lives) shown as red cells in the top row of the display
@@ -32,4 +32,4 @@ Simplified Arkanoid clone written in MIPS assembly for the MARS 4.5 simulator. T
 4. Open **Tools → Keyboard and Display MMIO Simulator** and click **Connect to MIPS**
 5. Assemble and run the program (**Run → Assemble**, then **Run → Go**)
 6. Click on the lower input rectangle ("KEYBOARD") of the MMIO Simulator window so that the key presses are received
-7. Move the paddle with **a** / **d**
+7. Move the paddle with **A** / **D**
