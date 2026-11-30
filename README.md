@@ -3,7 +3,7 @@
 * **Context:** Bachelor's Degree Project
 
 ## Overview
-Simplified Arkanoid clone written in MIPS assembly for the MARS 4.5 simulator. The game is drawn on the Bitmap Display and controlled through the Keyboard and Display MMIO Simulator.
+Simplified *Arkanoid* clone written in MIPS assembly for the MARS 4.5 simulator. The game is drawn on the Bitmap Display and controlled through the Keyboard and Display MMIO Simulator.
 
 ## Features
 * Paddle controlled with **A** / **D**, with limits at both screen margins
