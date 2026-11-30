@@ -21,7 +21,7 @@ Simplified Arkanoid clone written in MIPS assembly for the MARS 4.5 simulator. T
 * MARS 4.5
 
 ## Usage
-1. Open the `.asm` file in MARS 4.5
+1. Open the `.asm` file in [MARS 4.5](https://dpetersanderson.github.io/download.html)
 2. Open **Tools → Bitmap Display** and configure it as follows:
    * Unit width in pixels: `8`
    * Unit height in pixels: `8`
