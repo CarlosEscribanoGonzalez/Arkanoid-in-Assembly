@@ -1,6 +1,6 @@
 ## Project Information
 * **Creation date**: May 23, 2023
-* **Context:** Bachelor's Degree Project
+* **Context**: Bachelor's Degree Project
 
 ## Overview
 Simplified *Arkanoid* clone written in MIPS assembly for the [MARS 4.5 simulator](https://dpetersanderson.github.io/index.html). The game is drawn on the Bitmap Display and controlled through the Keyboard and Display MMIO Simulator.
